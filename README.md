@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # FED-HUB / AI Agent Library
 
 A long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint. It is intentionally built as a dependency-free static site so it can be pushed directly to GitHub and published with GitHub Pages.
