@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-HUB&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-HUB banner" />
 # FED-HUB
 > FED-HUB / AI Agent Library - a long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint, built as a dependency-free static site.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -14,6 +13,14 @@
 # FED-HUB / AI Agent Library
 
 A long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint. It is intentionally built as a dependency-free static site so it can be pushed directly to GitHub and published with GitHub Pages.
+
+## Diagrams
+
+![FED-HUB site map](images/site-map.png)
+
+![FED-HUB upload access](images/upload-access.png)
+
+![FED-HUB Pages publish flow](images/publish-flow.png)
 
 ## What is inside
 
