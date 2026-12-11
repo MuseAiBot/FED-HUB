@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FED-HUB, please cite it as below."
+type: software
+title: FED-HUB
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-HUB / AI Agent Library - a long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint, built as a dependency-free static site."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FED-HUB"
+url: "https://museaibot.github.io/FED-HUB/"
+license: MIT
+keywords:
+  - ai-agents
+  - library
+  - static-site
+  - fed-hub
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents

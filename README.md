@@ -1,5 +1,7 @@
 <div align="center">
 # FED-HUB
+
+![FED-HUB](assets/hero.svg)
 > FED-HUB / AI Agent Library - a long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint, built as a dependency-free static site.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
